@@ -1,45 +1,85 @@
 # SlotLab
 
-A lightweight GPU resource scheduling lab.
+A lightweight GPU resource scheduling and job lifecycle engineering lab.
 
-## Current Features
+Part of **PROJECT 2044 — ZAPPERA Engineering Program**.
 
-- First-fit GPU allocation
-- Duplicate job ID detection
-- Positive integer request validation
-- Input list preservation
+## Project Overview
 
-## Example
+SlotLab explores the fundamental engineering principles behind GPU resource scheduling, job execution, state management, and system reliability.
 
-    allocate([3, 7, 9], 5)
-    # (1, [3, 2, 9])
+## Development Progress
 
-## Design Decisions
+| Milestone | Module | Status |
+|---|---|---|
+| K001 | First-Fit GPU Allocation | Implemented |
+| K002 | Job Validation and Submission | Verification Pending |
+| K003 | FIFO Queue and Resource Lifecycle | Verification Pending |
+| K005 | State Machine and JSON Persistence | In Progress |
+| K006 | Best-Fit Scheduling | Planned |
 
-- First-fit selects the first eligible server.
-- A copied list prevents unintended input mutation.
-- Invalid requests raise ValueError.
+## Engineering Concepts
 
-## Complexity
+- GPU resource allocation
+- First-fit scheduling
+- Job validation and duplicate detection
+- FIFO queues
+- Resource accounting and invariants
+- State transition validation
+- Event logging
+- JSON persistence
+- Exception handling
+- Fault injection
+- Automated testing
 
-- Time: O(n)
-- Additional space: O(n)
+## Repository Structure
 
-## Verification Status
+```text
+slotlab/
+├── scheduler.py
+├── jobs.py
+├── engine.py
+├── reconstruction.py
+├── test_scheduler.py
+├── K003_queue/
+├── K005_state_machine/
+├── .gitignore
+└── README.md
+```
 
-- Full test suite: pending
-- Fault injection verification: pending
+## Technology Stack
 
-## Limitations
+- Python
+- pytest
+- JSON
+- Git and GitHub
 
-- Single-node allocation only
-- No persistent storage
-- No concurrent request handling
-- No physical GPU integration
+## Engineering Principles
 
-## Roadmap
+- Validate before mutate.
+- Preserve resource invariants.
+- Reject invalid state transitions.
+- Distinguish missing data from corrupted data.
+- Verify behavior through automated tests.
 
-- Job validation
-- Queue management
+## Current Limitations
+
+This repository is an educational engineering lab, not a production GPU scheduler.
+
+Physical GPU integration, distributed execution, concurrency control, and transactional persistence are not implemented.
+
+## Next Milestones
+
+- State machine verification
 - Best-fit scheduling
-- Persistent job state
+- Scheduling policy comparison
+- Independent implementation assessment
+- Module integration
+
+## Development Log
+
+Started: December 2026
+
+Status: Active Development
+
+PROJECT 2044
